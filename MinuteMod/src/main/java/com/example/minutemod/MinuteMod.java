@@ -86,7 +86,7 @@ public class MinuteMod implements ClientModInitializer {
             lastIndex = i;
             Action a = actions.get(i);
             a.run().accept(p);
-            p.displayClientMessage(Component.literal("Минута прошла: " + a.name()), true);
+            p.sendOverlayMessage(Component.literal("Минута прошла: " + a.name()));
         });
     }
 
