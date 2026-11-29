@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "minutemod",
+  "version": "${version}",
+  "name": "Minute Mod",
+  "description": "Раз в минуту с игроком случается случайное безопасное событие.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.minutemod.MinuteMod"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
