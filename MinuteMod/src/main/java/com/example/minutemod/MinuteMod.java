@@ -40,7 +40,7 @@ public class MinuteMod implements ClientModInitializer {
         actions.add(new Action("Левитация!", p -> {
             fx(p, MobEffects.LEVITATION, 5, 0);
             fx(p, MobEffects.SLOW_FALLING, 9, 0);   // 5 сек полёта + 4 сек мягкого спуска
-            fx(p, MobEffects.FIRE_RESISTANCE, 20, 0); // чтобы не упасть в лаву
+            fx(p, MobEffects.FIRE_RESISTANCE, 15, 0); // чтобы не упасть в лаву
         }));
         // 2. Перемешивание инвентаря (основные 36 слотов, броня и левая рука не трогаются)
         actions.add(new Action("Инвентарь перемешан!", MinuteMod::shuffleInventory));
